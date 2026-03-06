@@ -10,5 +10,7 @@ namespace TheKiwiCoder {
     [System.Serializable]
     public class Blackboard {
         public Vector3 moveToPosition;
+        public float hunger = 100f;
+        public GameObject foodTarget;
     }
 }

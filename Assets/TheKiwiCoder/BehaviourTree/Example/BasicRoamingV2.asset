@@ -1,0 +1,381 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8754077107127582826
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afb5496e8cd973748a10b3e3ef436ebd, type: 3}
+  m_Name: Repeat
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: e37bfc8a2b7af334cafeb1a6108bc586
+  position: {x: 300, y: 450}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+    hunger: 100
+    foodTarget: {fileID: 0}
+  description: 
+  drawGizmos: 0
+  child: {fileID: -5660333016957678146}
+  restartOnSuccess: 1
+  restartOnFailure: 0
+--- !u!114 &-7613313424767181554
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88ca0d2b1e6fdcb4ab623f9cd4f4200f, type: 3}
+  m_Name: EatFood
+  m_EditorClassIdentifier: Assembly-CSharp::EatFood
+  state: 0
+  started: 0
+  guid: 4e3462479a6fe0e4dbaaa4e8ec5b2385
+  position: {x: 150, y: 600}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+    hunger: 100
+    foodTarget: {fileID: 0}
+  description: 
+  drawGizmos: 0
+  eatDistance: 1
+--- !u!114 &-6741321042771964273
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13f9da030c2675c4dbf60f82d2f3d6ff, type: 3}
+  m_Name: FindFood
+  m_EditorClassIdentifier: Assembly-CSharp::FindFood
+  state: 0
+  started: 0
+  guid: 6b3990c24c0664243ab57f084cd61bab
+  position: {x: -150, y: 600}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+    hunger: 100
+    foodTarget: {fileID: 0}
+  description: 
+  drawGizmos: 0
+  hungerThreshold: 50
+  foodNameTag: Food
+--- !u!114 &-5709361541326314240
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7bf77e26564daa41815cba042a730aa, type: 3}
+  m_Name: InterruptSelector
+  m_EditorClassIdentifier: Assembly-CSharp::TheKiwiCoder.InterruptSelector
+  state: 0
+  started: 0
+  guid: 2ad78ea97201411468e49adfedbdad09
+  position: {x: 150, y: 300}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+    hunger: 100
+    foodTarget: {fileID: 0}
+  description: 
+  drawGizmos: 0
+  children:
+  - {fileID: -5238441997846583200}
+  - {fileID: -8754077107127582826}
+--- !u!114 &-5660333016957678146
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61431bba79d7d7843b82bf1de71703f5, type: 3}
+  m_Name: Sequencer
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 74a286b60eaf8ea45b9bd84db9ce177b
+  position: {x: -22, y: 118}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+    hunger: 100
+    foodTarget: {fileID: 0}
+  description: 
+  drawGizmos: 0
+  children:
+  - {fileID: 6402316061889451186}
+  - {fileID: -2247863421084346560}
+  - {fileID: -4755641854017797634}
+--- !u!114 &-5238441997846583200
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61431bba79d7d7843b82bf1de71703f5, type: 3}
+  m_Name: Sequencer
+  m_EditorClassIdentifier: Assembly-CSharp::TheKiwiCoder.Sequencer
+  state: 0
+  started: 0
+  guid: 32b67760bbbcc05458bbf3c7a466962b
+  position: {x: 0, y: 450}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+    hunger: 100
+    foodTarget: {fileID: 0}
+  description: 
+  drawGizmos: 0
+  children:
+  - {fileID: -6741321042771964273}
+  - {fileID: 1820080496651967351}
+  - {fileID: -7613313424767181554}
+--- !u!114 &-4876991452193242326
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afb5496e8cd973748a10b3e3ef436ebd, type: 3}
+  m_Name: Repeat
+  m_EditorClassIdentifier: Assembly-CSharp::TheKiwiCoder.Repeat
+  state: 0
+  started: 0
+  guid: a1ee23bac0212d74d9a4ed50a7905581
+  position: {x: 150, y: 200}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+    hunger: 100
+    foodTarget: {fileID: 0}
+  description: 
+  drawGizmos: 0
+  child: {fileID: -5709361541326314240}
+  restartOnSuccess: 1
+  restartOnFailure: 0
+--- !u!114 &-4755641854017797634
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a5134d9de14153468b48928d3e7359a, type: 3}
+  m_Name: Wait
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: d654e6bf449ef0a4e9d4228651cef97e
+  position: {x: 148, y: 289}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+    hunger: 100
+    foodTarget: {fileID: 0}
+  description: 
+  drawGizmos: 0
+  duration: 1
+--- !u!114 &-2247863421084346560
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4489e3e257543504c8fc9f891246af6c, type: 3}
+  m_Name: MoveToPosition
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: 6bc6981b00778a744bc6d4097134e636
+  position: {x: -22, y: 289}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+    hunger: 100
+    foodTarget: {fileID: 0}
+  description: 
+  drawGizmos: 0
+  speed: 5
+  stoppingDistance: 0.1
+  updateRotation: 1
+  acceleration: 40
+  tolerance: 1
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d285eb63c2cdd74180de7cfceaa96ad, type: 3}
+  m_Name: BasicRoamingV2
+  m_EditorClassIdentifier: 
+  rootNode: {fileID: 4300890025194573056}
+  treeState: 0
+  nodes:
+  - {fileID: 4300890025194573056}
+  - {fileID: -8754077107127582826}
+  - {fileID: -5660333016957678146}
+  - {fileID: -4755641854017797634}
+  - {fileID: 6402316061889451186}
+  - {fileID: -2247863421084346560}
+  - {fileID: 4030666067739407190}
+  - {fileID: 5436427156159960133}
+  - {fileID: -4876991452193242326}
+  - {fileID: -5709361541326314240}
+  - {fileID: -5238441997846583200}
+  - {fileID: -6741321042771964273}
+  - {fileID: -7613313424767181554}
+  - {fileID: 1820080496651967351}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+    hunger: 100
+    foodTarget: {fileID: 0}
+--- !u!114 &1820080496651967351
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4489e3e257543504c8fc9f891246af6c, type: 3}
+  m_Name: MoveToPosition
+  m_EditorClassIdentifier: Assembly-CSharp::MoveToPosition
+  state: 0
+  started: 0
+  guid: fb70e84eca8e31347952cf342093d766
+  position: {x: 0, y: 600}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+    hunger: 100
+    foodTarget: {fileID: 0}
+  description: 
+  drawGizmos: 0
+  speed: 5
+  stoppingDistance: 0.1
+  updateRotation: 1
+  acceleration: 40
+  tolerance: 1
+--- !u!114 &4030666067739407190
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2932073b8a6c3b34391576c45d359457, type: 3}
+  m_Name: Parallel
+  m_EditorClassIdentifier: Assembly-CSharp::TheKiwiCoder.Parallel
+  state: 0
+  started: 0
+  guid: 8e980c23a971ecb4b814644850881eac
+  position: {x: 0, y: 50}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+    hunger: 100
+    foodTarget: {fileID: 0}
+  description: 
+  drawGizmos: 0
+  children:
+  - {fileID: 5436427156159960133}
+  - {fileID: -4876991452193242326}
+--- !u!114 &4300890025194573056
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 163c147d123e4a945b688eddc64e3ea5, type: 3}
+  m_Name: RootNode
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: ca00e6aa7ca72c144ae99d826e0d13e4
+  position: {x: -22, y: -102}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+    hunger: 100
+    foodTarget: {fileID: 0}
+  description: 
+  drawGizmos: 0
+  child: {fileID: 4030666067739407190}
+--- !u!114 &5436427156159960133
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3154bba6d342d5b45a6c0a8d3c02bcf8, type: 3}
+  m_Name: UpdateHunger
+  m_EditorClassIdentifier: Assembly-CSharp::UpdateHunger
+  state: 0
+  started: 0
+  guid: a4b67d0dfd7af49408d8710e429208e9
+  position: {x: -150, y: 200}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+    hunger: 100
+    foodTarget: {fileID: 0}
+  description: 
+  drawGizmos: 0
+  hungerDepletionRate: 5
+--- !u!114 &6402316061889451186
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0a055ff4bd9e6642b3f0dff32a86e1d, type: 3}
+  m_Name: RandomPosition
+  m_EditorClassIdentifier: 
+  state: 0
+  started: 0
+  guid: e8b7b3236babb5b45a8c128a30261cab
+  position: {x: -194, y: 289}
+  blackboard:
+    moveToPosition: {x: 0, y: 0, z: 0}
+    hunger: 100
+    foodTarget: {fileID: 0}
+  description: 
+  drawGizmos: 0
+  min: {x: -20, y: -20}
+  max: {x: 20, y: 20}
